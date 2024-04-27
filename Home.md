@@ -10,3 +10,8 @@ De ser el caso en que si cumpla los requisitos se podrá proceder a escoger el c
 En este diagrama se muestran las clases creadas para la utilización de los datos en el código.
 
 ![Diagrama_Clases_ProyectoFinal_Votaciones](https://github.com/ezzzewav/Proyecto_Final/assets/165850366/2573bbdc-64e4-469e-a20a-80cf08270d14)
+
+## Diagrama de flujo: 
+Este diagrama muestra el flujo que debe seguir el codigo bajo un funcionamiento optimo.
+
+![Diagrama_ProyectoFinal_Votaciones](https://github.com/ezzzewav/Proyecto_Final/assets/165850366/31b09df2-58bf-4c0c-98dd-834bdec9eeba)
