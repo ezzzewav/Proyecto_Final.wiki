@@ -18,5 +18,5 @@ En este diagrama se muestran las clases creadas para la utilización de los dato
 ## Diagrama de flujo
 Este diagrama muestra el flujo que debe seguir el código bajo un funcionamiento optimo.
 
-![Diagrama_ProyectoFinal_Votaciones](https://github.com/ezzzewav/Proyecto_Final/assets/165850366/282c99ba-0e48-4f31-a95c-4130152e3eea)
+![Diagrama_ProyectoFinal_Votaciones](https://github.com/ezzzewav/Proyecto_Final/assets/165850366/cb9b9f25-eac5-495a-80c6-3de196f758db)
 
