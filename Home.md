@@ -6,6 +6,9 @@ Hemos creado un sistema en Python utilizando clases para definir los datos que e
 
 De ser el caso en que si cumpla los requisitos se podrá proceder a escoger el candidato/partido que el votante desee. De lo contrario se cerrará el sistema para impedir un voto erróneo.
 
+Aqui se adjunta un link donde s epuede visualizar la presentacion de la defense del proyecto: 
+https://www.canva.com/design/DAGBIBTjkzw/0V-lX_I4E68YNwJhBUP7dw/edit?utm_content=DAGBIBTjkzw&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton
+
 ## Diagrama de clases:
 En este diagrama se muestran las clases creadas para la utilización de los datos en el código.
 
